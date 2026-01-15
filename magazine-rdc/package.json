@@ -1,0 +1,34 @@
+{
+  "name": "magazine-rdc",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "api-server": "node ../backend/server.js",
+    "email-server": "node server/emailServer.js",
+    "dev:all": "concurrently \"npm run dev\" \"npm run api-server\" \"npm run email-server\""
+  },
+  "dependencies": {
+    "@vueup/vue-quill": "^1.2.0",
+    "axios": "^1.13.2",
+    "bootstrap": "^5.3.8",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "leaflet": "^1.9.4",
+    "lucide-vue-next": "^0.555.0",
+    "nodemailer": "^6.9.16",
+    "pinia": "^3.0.4",
+    "quill": "^2.0.3",
+    "vue": "^3.5.24",
+    "vue-router": "^4.6.3"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.0.1",
+    "concurrently": "^9.1.0",
+    "vite": "^7.2.4"
+  }
+}
